@@ -1,0 +1,15 @@
+# Node
+node_modules/
+npm-debug.log
+.env
+
+# React
+build/
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.env.local
